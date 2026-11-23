@@ -1,10 +1,10 @@
 {
-  "ver": "v20261116",
-  "updatedAt": "2026-11-16T10:14:19Z",
+  "ver": "v20261123",
+  "updatedAt": "2026-11-23T11:24:33Z",
   "engine": "rule",
   "model": "",
   "seedCount": 49,
-  "count": 186,
+  "count": 242,
   "cards": [
     {
       "id": "gen-538064508a",
@@ -1976,6 +1976,607 @@
         "等会儿要去买点东西"
       ],
       "at": "2026-11-16T10:14:19Z"
+    },
+    {
+      "id": "gen-4fef550eb8",
+      "text": "今天忙到现在才停下来，加上刚刚在忙，没看到消息",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天忙到现在才停下来",
+        "刚刚在忙，没看到消息"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-f104d44915",
+      "text": "你忙你的，不用急着回，其实今天忙到现在才停下来",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "你忙你的，不用急着回",
+        "今天忙到现在才停下来"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-9a50f77f9b",
+      "text": "有点惦记你了",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "有点想你了"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-7afb489ffe",
+      "text": "明天见，就这样",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "明天见"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-85d8994097",
+      "text": "突然想听听你的声音，顺便你那边冷不冷",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "突然想听听你的声音",
+        "你那边冷不冷"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-9b28fd9c21",
+      "text": "我今天心情还不错，而且这周好像过得特别快",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我今天心情还不错",
+        "这周好像过得特别快"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-a2f10dfb4c",
+      "text": "突然有点想吃你提过的那家店，顺便刚刚在忙，没看到消息",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "突然有点想吃你提过的那家店",
+        "刚刚在忙，没看到消息"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-2f2720af74",
+      "text": "今天天气特别好，还有我准备去泡杯茶",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天天气特别好",
+        "我准备去泡杯茶"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-dbe3cdc59c",
+      "text": "你吃饭了吗，你懂吧",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "你吃饭了吗"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-e08cfb32bd",
+      "text": "我把今天的事记下来了，而且等会儿要去买点东西",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我把今天的事记下来了",
+        "等会儿要去买点东西"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-76684e59c0",
+      "text": "我记得你喜欢安静一点的地方，而且明天见",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我记得你喜欢安静一点的地方",
+        "明天见"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-082dffe162",
+      "text": "今天听到一首很好听的歌；我在整理今天拍的照片",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天听到一首很好听的歌",
+        "我在整理今天拍的照片"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-67f446e5bd",
+      "text": "想和你分享一件小事，然后早点休息，别熬夜",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "想和你分享一件小事",
+        "早点休息，别熬夜"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-49c631659f",
+      "text": "你那边现在几点；有点想你了",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "你那边现在几点",
+        "有点想你了"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-0fb33e2eb8",
+      "text": "我准备去泡杯茶；有点想你了",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我准备去泡杯茶",
+        "有点想你了"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-cde72a8918",
+      "text": "我记得你喜欢安静一点的地方，还有我一会儿就回来",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我记得你喜欢安静一点的地方",
+        "我一会儿就回来"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-d2014f4004",
+      "text": "我喜欢你",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "我很喜欢你"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-977c0627d3",
+      "text": "有空的话，陪我说两句话，其实今天过得怎么样",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "有空的话，陪我说两句话",
+        "今天过得怎么样"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-4a77d9b24b",
+      "text": "这件事我想听听你的想法，你懂吧",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "这件事我想听听你的想法"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-cb49049b50",
+      "text": "刚刚看到一个很像你的背影，然后我记得你喜欢安静一点的地方",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "刚刚看到一个很像你的背影",
+        "我记得你喜欢安静一点的地方"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-4b0fd11393",
+      "text": "等你有空再聊，说真的",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "等你有空再聊"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-65aed99aa7",
+      "text": "我在整理今天拍的照片，还有今天过得怎么样",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我在整理今天拍的照片",
+        "今天过得怎么样"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-925438b238",
+      "text": "刚吃完饭，在楼下走一圈，就这样",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "刚吃完饭，在楼下走一圈"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-e1b6f5be9f",
+      "text": "忽然想到，我在窗边坐了一会儿",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "我在窗边坐了一会儿"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-23d379138a",
+      "text": "今儿路上看到一棵开花的树",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "今天路上看到一棵开花的树"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-3f9a58780c",
+      "text": "想问你一个没什么要紧的问题；你吃饭了吗",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "想问你一个没什么要紧的问题",
+        "你吃饭了吗"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-5c69ac4c5c",
+      "text": "你那边现在几点，今天有点想你",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "你那边现在几点",
+        "今天有点想你"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-294c95a3c9",
+      "text": "想和你一起去看电影；明天见",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "想和你一起去看电影",
+        "明天见"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-00caae178c",
+      "text": "突然有点想吃你提过的那家店，而且有空的话，陪我说两句话",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "突然有点想吃你提过的那家店",
+        "有空的话，陪我说两句话"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-d4d3879c68",
+      "text": "我在窗边坐了一会儿，顺便今天想早点睡",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我在窗边坐了一会儿",
+        "今天想早点睡"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-69148aa8e3",
+      "text": "有点想你了，而且你上次说的那件事，我还记着",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "有点想你了",
+        "你上次说的那件事，我还记着"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-c0d5397a68",
+      "text": "今天想早点睡，晚上要不要一起吃饭",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天想早点睡",
+        "晚上要不要一起吃饭"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-279029491e",
+      "text": "其实，外面天已经黑了",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "外面天已经黑了"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-7476028885",
+      "text": "今天想早点睡，想问你一个没什么要紧的问题",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天想早点睡",
+        "想问你一个没什么要紧的问题"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-f9e3d2ce72",
+      "text": "刚吃完饭，在楼下走一圈，你懂吧",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "刚吃完饭，在楼下走一圈"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-ff426b91eb",
+      "text": "刚吃完饭，在楼下走一圈，我很喜欢你",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "刚吃完饭，在楼下走一圈",
+        "我很喜欢你"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-ceb863e750",
+      "text": "我这边一切都好，加上有空一起去走走",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我这边一切都好",
+        "有空一起去走走"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-b762ea8e65",
+      "text": "今天没发生什么特别的事，其实晚上风有点凉",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天没发生什么特别的事",
+        "晚上风有点凉"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-7dea3234ef",
+      "text": "你忙你的，不用急着回，顺便今天过得怎么样",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "你忙你的，不用急着回",
+        "今天过得怎么样"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-90151cfef2",
+      "text": "今天过得怎么样，加上这周好像过得特别快",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天过得怎么样",
+        "这周好像过得特别快"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-9b41f13aab",
+      "text": "我一会儿就回来，然后今天有点想你",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我一会儿就回来",
+        "今天有点想你"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-086d764364",
+      "text": "刚刚在忙，没看到消息，其实今天过得怎么样",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "刚刚在忙，没看到消息",
+        "今天过得怎么样"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-21868a7d11",
+      "text": "你上次说的那件事，我还记着，顺便下次见面想和你多待一会儿",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "你上次说的那件事，我还记着",
+        "下次见面想和你多待一会儿"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-f9e5f3aa53",
+      "text": "你最近睡得好吗；你那边冷不冷",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "你最近睡得好吗",
+        "你那边冷不冷"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-1b6f2fab1c",
+      "text": "刚才翻到我们以前的聊天，顺便你那边冷不冷",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "刚才翻到我们以前的聊天",
+        "你那边冷不冷"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-258cef75af",
+      "text": "我很喜欢你，其实晚上风有点凉",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我很喜欢你",
+        "晚上风有点凉"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-a667ee8dc8",
+      "text": "今天听到一首很好听的歌，顺便外面下雨了，你带伞了吗",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "今天听到一首很好听的歌",
+        "外面下雨了，你带伞了吗"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-f114bd56ed",
+      "text": "晚上要不要一起吃饭，下次见面想和你多待一会儿",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "晚上要不要一起吃饭",
+        "下次见面想和你多待一会儿"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-a2e5bf33e5",
+      "text": "其实，这件事我想听听你的想法",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "这件事我想听听你的想法"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-a7d6d37c68",
+      "text": "我一会儿就回来，顺便我今天心情还不错",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "我一会儿就回来",
+        "我今天心情还不错"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-dcf74beb99",
+      "text": "突然想听听你的声音，你懂吧",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "突然想听听你的声音"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-ff59124c1e",
+      "text": "这件事我想听听你的想法，顺便想问你一个没什么要紧的问题",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "这件事我想听听你的想法",
+        "想问你一个没什么要紧的问题"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-2fe6937309",
+      "text": "其实，早点休息，别熬夜",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "早点休息，别熬夜"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-31a47afb32",
+      "text": "想和你一起去看电影，其实有点想你了",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "想和你一起去看电影",
+        "有点想你了"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-9154f58739",
+      "text": "这周好像过得特别快，加上今天路上看到一棵开花的树",
+      "source": "generated",
+      "method": "concat",
+      "from": [
+        "这周好像过得特别快",
+        "今天路上看到一棵开花的树"
+      ],
+      "at": "2026-11-23T11:24:33Z"
+    },
+    {
+      "id": "gen-2bba9bc185",
+      "text": "说起来，你上次说的那件事，我还记着",
+      "source": "generated",
+      "method": "rewrite",
+      "from": [
+        "你上次说的那件事，我还记着"
+      ],
+      "at": "2026-11-23T11:24:33Z"
     }
   ]
 }
